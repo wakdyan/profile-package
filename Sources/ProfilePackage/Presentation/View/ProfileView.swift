@@ -3,7 +3,7 @@ import SwiftUI
 internal import Kingfisher
 
 public struct ProfileView: View {
-  public init() {}
+  public init() { }
 
   public var body: some View {
     VStack {
